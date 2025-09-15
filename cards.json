@@ -1,0 +1,83 @@
+[
+    {
+        "card": "Quicksilver ",
+        "Reward": 1.5,
+        "Travel": 5,
+        "Annual Fee": 0,
+        "APR": 24.24,
+        "Signup Bonus": 200,
+        "Foreign Transaction Fee": 0
+    },
+    {
+        "card": "Savor One",
+        "Reward": 3,
+        "Travel": 5,
+        "Annual Fee": 0,
+        "APR": 24.24,
+        "Signup Bonus": 200,
+        "Foreign Transaction Fee": 0
+    },
+    {
+        "card": "Venture One",
+        "Reward": 1.25,
+        "Travel": 5,
+        "Annual Fee": 0,
+        "APR": 24.24,
+        "Signup Bonus": 200,
+        "Foreign Transaction Fee": 0
+    },
+    {
+        "card": "Venture",
+        "Reward": 2,
+        "Travel": 5,
+        "Annual Fee": 95,
+        "APR": 24,
+        "Signup Bonus": 750,
+        "Foreign Transaction Fee": 0
+    },
+    {
+        "card": "Venture X",
+        "Reward": 2,
+        "Travel": 10,
+        "Annual Fee": 935,
+        "APR": 24,
+        "Signup Bonus": 750,
+        "Foreign Transaction Fee": 0
+    },
+    {
+        "card": "SavorOne Student",
+        "Reward": 3,
+        "Travel": 0,
+        "Annual Fee": 0,
+        "APR": 24.24,
+        "Signup Bonus": 0,
+        "Foreign Transaction Fee": 0
+    },
+    {
+        "card": "QuickSilver Student",
+        "Reward": 1.5,
+        "Travel": 0,
+        "Annual Fee": 0,
+        "APR": 24.24,
+        "Signup Bonus": 0,
+        "Foreign Transaction Fee": 0
+    },
+    {
+        "card": "QuickSilver Secured",
+        "Reward": 0,
+        "Travel": 0,
+        "Annual Fee": 0,
+        "APR": 24.24,
+        "Signup Bonus": 0,
+        "Foreign Transaction Fee": 0
+    },
+    {
+        "card": "Platinum Secured",
+        "Reward": 0,
+        "Travel": 0,
+        "Annual Fee": 0,
+        "APR": 24.24,
+        "Signup Bonus": 0,
+        "Foreign Transaction Fee": 0
+    }
+]
